@@ -1,9 +1,10 @@
-node_modules/
+# Hugo build output
+public/
 dist/
-site/data/webpack.json
-/npm-debug.log
-yarn-error.log
-.netlify/
+resources/
 
-cypress/videos
-cypress/screenshots
+# Log files
+*.log
+
+# Hugo lock file
+.hugo_build.lock
